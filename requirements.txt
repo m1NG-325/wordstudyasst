@@ -1,0 +1,5 @@
+numpy
+vosk
+PyAudioWPatch
+rapidocr-onnxruntime
+opencv-python
